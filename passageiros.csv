@@ -1,0 +1,11 @@
+nome,cpf,tipo_logradouro,nome_logradouro,numero,bairro,cidade,estado,pais,cep
+Beatriz Costa,11111111111,Rua,Getúlio Vargas,150,Centro,Juiz de Fora,MG,Brasil,36010050
+Tiago Martins,22222222222,Avenida,Barão do Rio Branco,500,São Mateus,Juiz de Fora,MG,Brasil,36025010
+Natália Ribeiro,33333333333,Rua,Santa Rita,75,Cascatinha,Juiz de Fora,MG,Brasil,36033020
+Felipe Gomes,44444444444,Avenida,Getúlio Vargas,1000,Centro,Juiz de Fora,MG,Brasil,36010060
+Camila Santos,55555555555,Rua,João Pessoa,200,Spina Ville,Juiz de Fora,MG,Brasil,36037010
+Rodrigo Oliveira,66666666666,Travessa,Tiradentes,50,Granjas Bethel,Juiz de Fora,MG,Brasil,36038010
+Mariana Costa,77777777777,Alameda,Vicente Suaves,300,Salvaterra,Juiz de Fora,MG,Brasil,36033030
+Gabriel Silva,88888888888,Rua,Espírito Santo,120,Passos,Juiz de Fora,MG,Brasil,36050010
+Isabela Lima,99999999999,Avenida,Afonso Pena,450,Centro,Juiz de Fora,MG,Brasil,36010070
+Lucas Rocha,10101010101,Beco,São José,25,Santa Terezinha,Juiz de Fora,MG,Brasil,36045010
